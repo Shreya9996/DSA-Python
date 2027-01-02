@@ -15,6 +15,8 @@ class Solution(object):
             "8":"tuv",
             "9":"wxyz"
         }
+
+
         result = []
         def solve(index,subset):
 
@@ -26,6 +28,8 @@ class Solution(object):
                 subset.append(ch)
                 solve(index+1,subset)
                 subset.pop()
+
+                
         solve(0,[])
         return result
 
